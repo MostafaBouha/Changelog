@@ -1,0 +1,90 @@
+body{
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 30px;
+    margin-left: 100px;
+    margin-right: 150px;
+}
+h1 {
+    text-align: center;
+}
+
+.titre {
+    text-align: center;
+    color: grey;
+    margin-bottom: 40px;
+}
+
+.item-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    min-height: 80px; /* Fixed height instead of 100vh */
+}
+
+.date {
+    color: lightslategray;
+    flex: 1;
+    padding-right: 40px;
+    text-align: right;
+}
+
+.bullet-container {
+    flex: 0 0 auto; /* Don't grow or shrink */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    min-height: 80px;
+    position: relative;
+    width: 20px; /* Fixed width for bullet container */
+}
+
+.bullet-line {
+    background-color: black;
+    width: 2px;
+    height: 100%;
+    position: absolute;
+    top: 0;
+}
+
+.bullet {
+    background-color: black;
+    width: 15px;
+    height: 15px;
+    border: 1px solid black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.change {
+    color: black;
+    flex: 1;
+    padding-left: 40px;
+}
+
+/* Remove line from last item */
+.item-container:last-child .bullet-line {
+    display: none;
+}
+.visit{
+    border-color: black ;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+button{
+    background-color: black;
+    padding: 15px;
+    color : white;
+    margin-left: 5px;
+    border-radius: 10px;
+}
